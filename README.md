@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020604,35:06271B,70:087A4B,100:00FF9C&height=210&section=header&text=KALSARA%20MALEESHA&fontSize=43&fontColor=00FF9C&fontAlignY=38&desc=CYBER%20SECURITY%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%7C%20SECURITY%20ENGINEERING&descAlignY=61&descSize=12" width="100%" alt="Kalsara Maleesha Cybersecurity Header"/>
@@ -9,10 +8,6 @@
 
 <a href="https://zyqron.me/">
 <img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-00FF9C?style=for-the-badge&logo=vercel&logoColor=black&labelColor=050B08" alt="Portfolio"/>
-</a>
-
-<a href="https://github.com/Kalsara25">
-<img src="https://img.shields.io/badge/GITHUB-KALSARA25-101820?style=for-the-badge&logo=github&logoColor=00FF9C" alt="GitHub"/>
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=Kalsara25&label=PROFILE+VISITORS&color=00ff9c&style=for-the-badge" alt="Profile Visitors"/>
@@ -42,16 +37,6 @@
 <img src="https://img.shields.io/badge/IDENTITY-CYBERSECURITY%20UNDERGRADUATE-00ff9c?style=for-the-badge&labelColor=050b08" alt="Identity"/>
 
 <img src="https://img.shields.io/badge/FOCUS-AI%20%2B%20CYBER%20SECURITY-00ff9c?style=flat-square&labelColor=050b08" alt="Focus"/>
-
-<br/><br/>
-
-<a href="https://zyqron.me/">
-<img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-00ff9c?style=flat-square&logo=vercel&logoColor=black" alt="Portfolio"/>
-</a>
-
-<a href="https://github.com/Kalsara25">
-<img src="https://img.shields.io/badge/GITHUB-VISIT-181717?style=flat-square&logo=github" alt="GitHub"/>
-</a>
 
 </div>
 
@@ -112,18 +97,6 @@ I'm currently building my foundation in cybersecurity while exploring how AI can
 - Improve application security skills.
 - Develop cloud security fundamentals.
 - Prepare for a global security career.
-
-<br/>
-
-## Connect & Explore
-
-<a href="https://zyqron.me/">
-<img src="https://img.shields.io/badge/Explore-My%20Portfolio-00ff9c?style=flat-square&logo=googlechrome&logoColor=00ff9c" alt="Website"/>
-</a>
-
-<a href="https://github.com/Kalsara25">
-<img src="https://img.shields.io/badge/GitHub-Profile-white?style=flat-square&logo=github" alt="GitHub"/>
-</a>
 
 </td>
 </tr>
@@ -214,17 +187,9 @@ I'm currently building my foundation in cybersecurity while exploring how AI can
 
 <br/>
 
-### Account Statistics
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kalsara25&theme=github_dark" width="100%" alt="GitHub Profile Statistics"/>
-
-<br/>
-
-<br/>
-
 <img src="./metrics.svg" width="80%" alt="GitHub Metrics Dashboard"/>
 
-<br/>
+<br/><br/>
 
 ### Language Distribution
 
@@ -246,61 +211,4 @@ I'm currently building my foundation in cybersecurity while exploring how AI can
 
 <br/>
 
-<a href="https://github.com/Kalsara25?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-00ff9c?style=for-the-badge&logo=github&logoColor=black&labelColor=050b08" alt="Explore Repositories"/>
-</a>
-
-</div>
-
----
-
-## Research & Career Roadmap
-
-| Area | Direction |
-|:---|:---|
-| AI Security | Phishing ML, LLM/Data Leak Risks |
-| AppSec | Web Vulnerability Testing |
-| SOC | Log Analysis & Triage |
-| Cloud | AWS / GCP Basics |
-| Development | Secure Programming |
-| Career | German Language + Security Engineering |
-
-<br/>
-
-<div align="center">
-
-*Focused on building knowledge through consistent learning, research and practical projects.*
-
-</div>
-
----
-
-<div align="center">
-
-## Let's Connect
-
-*Always interested in learning, building and exploring new ideas.*
-
-<br/>
-
-<a href="https://zyqron.me/">
-<img src="https://img.shields.io/badge/PORTFOLIO-00ff9c?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/>
-</a>
-
-<a href="https://github.com/Kalsara25">
-<img src="https://img.shields.io/badge/GITHUB-101820?style=for-the-badge&logo=github&logoColor=00ff9c" alt="GitHub"/>
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&repeat=true&width=650&lines=Learning.+Building.+Researching.+Securing.;Every+challenge+is+an+opportunity+to+learn.;The+future+belongs+to+those+who+keep+building." alt="Closing Animation"/>
-
-<br/><br/>
-
-<sub>Designed with curiosity. Developed with purpose. Improved through experience.</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,40:087A4B,75:06271B,100:020604&height=150&section=footer" width="100%" alt="Cybersecurity Footer"/>
-
-</div>
+<a href="
