@@ -220,6 +220,12 @@ I'm currently building my foundation in cybersecurity while exploring how AI can
 
 <br/>
 
+<br/>
+
+<img src="./metrics.svg" width="80%" alt="GitHub Metrics Dashboard"/>
+
+<br/>
+
 ### Language Distribution
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kalsara25&theme=github_dark" width="48%" alt="Repository Languages"/>
