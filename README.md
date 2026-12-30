@@ -211,4 +211,36 @@ I'm currently building my foundation in cybersecurity while exploring how AI can
 
 <br/>
 
-<a href="
+<a href="https://github.com/Kalsara25?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-00ff9c?style=for-the-badge&logo=github&logoColor=black&labelColor=050b08" alt="Explore Repositories"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## Let's Connect
+
+*Always interested in learning, building and exploring new ideas.*
+
+<br/>
+
+<a href="https://zyqron.me/">
+<img src="https://img.shields.io/badge/PORTFOLIO-00ff9c?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&repeat=true&width=650&lines=Learning.+Building.+Researching.+Securing.;Every+challenge+is+an+opportunity+to+learn.;The+future+belongs+to+those+who+keep+building." alt="Closing Animation"/>
+
+<br/><br/>
+
+<sub>Designed with curiosity. Developed with purpose. Improved through experience.</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,40:087A4B,75:06271B,100:020604&height=150&section=footer" width="100%" alt="Cybersecurity Footer"/>
+
+</div>
